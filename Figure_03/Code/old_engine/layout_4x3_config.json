@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "width_in": 7.2,
+  "height_in": 6.32,
+  "font_size": 10.5,
+  "camera_zoom": 1.05,
+  "arrow_scale": 1.75,
+  "conduit_opacity": 0.56,
+  "all_panels_ticks": true,
+  "x_major_ticks": [
+    0,
+    12,
+    23
+  ],
+  "ang_x": 45.72,
+  "ang_y": -27.66,
+  "panels": [
+    [
+      [
+        0.088,
+        0.72239,
+        0.232,
+        0.255
+      ],
+      [
+        0.348,
+        0.72239,
+        0.232,
+        0.255
+      ],
+      [
+        0.602,
+        0.72239,
+        0.232,
+        0.255
+      ]
+    ],
+    [
+      [
+        0.088,
+        0.49922,
+        0.232,
+        0.255
+      ],
+      [
+        0.348,
+        0.49922,
+        0.232,
+        0.255
+      ],
+      [
+        0.602,
+        0.49922,
+        0.232,
+        0.255
+      ]
+    ],
+    [
+      [
+        0.088,
+        0.27606,
+        0.232,
+        0.255
+      ],
+      [
+        0.348,
+        0.27606,
+        0.232,
+        0.255
+      ],
+      [
+        0.602,
+        0.27606,
+        0.232,
+        0.255
+      ]
+    ],
+    [
+      [
+        0.088,
+        0.05289,
+        0.232,
+        0.255
+      ],
+      [
+        0.348,
+        0.05289,
+        0.232,
+        0.255
+      ],
+      [
+        0.602,
+        0.05289,
+        0.232,
+        0.255
+      ]
+    ]
+  ],
+  "colorbars": [
+    [
+      0.848,
+      0.74476,
+      0.013,
+      0.18928
+    ],
+    [
+      0.848,
+      0.52159,
+      0.013,
+      0.18928
+    ],
+    [
+      0.848,
+      0.29842,
+      0.013,
+      0.18928
+    ],
+    [
+      0.848,
+      0.07526,
+      0.013,
+      0.18928
+    ]
+  ],
+  "labels": {
+    "sub_0_0": {
+      "x": 0.078,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "model_0": {
+      "x": 0.112,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_0_1": {
+      "x": 0.338,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "model_1": {
+      "x": 0.371,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_0_2": {
+      "x": 0.596,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "model_2": {
+      "x": 0.629,
+      "y": 0.95034,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "xlabel_0": {
+      "x": 0.326,
+      "y": 0.73606,
+      "ha": "center",
+      "va": "center",
+      "rotation": 45.72,
+      "bold": false
+    },
+    "ylabel_0": {
+      "x": 0.114,
+      "y": 0.76724,
+      "ha": "center",
+      "va": "center",
+      "rotation": -27.66,
+      "bold": false
+    },
+    "zlabel_0": {
+      "x": 0.029,
+      "y": 0.85266,
+      "ha": "center",
+      "va": "center",
+      "rotation": 90,
+      "bold": false
+    },
+    "cblabel_0": {
+      "x": 0.927,
+      "y": 0.8394,
+      "ha": "center",
+      "va": "center",
+      "rotation": 270,
+      "bold": false
+    },
+    "sub_1_0": {
+      "x": 0.078,
+      "y": 0.6885,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_1_1": {
+      "x": 0.338,
+      "y": 0.6885,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_1_2": {
+      "x": 0.596,
+      "y": 0.6885,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "xlabel_1": {
+      "x": 0.326,
+      "y": 0.51289,
+      "ha": "center",
+      "va": "center",
+      "rotation": 45.72,
+      "bold": false
+    },
+    "ylabel_1": {
+      "x": 0.114,
+      "y": 0.54408,
+      "ha": "center",
+      "va": "center",
+      "rotation": -27.66,
+      "bold": false
+    },
+    "zlabel_1": {
+      "x": 0.029,
+      "y": 0.62949,
+      "ha": "center",
+      "va": "center",
+      "rotation": 90,
+      "bold": false
+    },
+    "cblabel_1": {
+      "x": 0.927,
+      "y": 0.60963,
+      "ha": "center",
+      "va": "center",
+      "rotation": 270,
+      "bold": false
+    },
+    "sub_2_0": {
+      "x": 0.078,
+      "y": 0.46534,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_2_1": {
+      "x": 0.338,
+      "y": 0.46534,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_2_2": {
+      "x": 0.596,
+      "y": 0.46534,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "xlabel_2": {
+      "x": 0.326,
+      "y": 0.28972,
+      "ha": "center",
+      "va": "center",
+      "rotation": 45.72,
+      "bold": false
+    },
+    "ylabel_2": {
+      "x": 0.114,
+      "y": 0.32091,
+      "ha": "center",
+      "va": "center",
+      "rotation": -27.66,
+      "bold": false
+    },
+    "zlabel_2": {
+      "x": 0.029,
+      "y": 0.40633,
+      "ha": "center",
+      "va": "center",
+      "rotation": 90,
+      "bold": false
+    },
+    "cblabel_2": {
+      "x": 0.927,
+      "y": 0.39306,
+      "ha": "center",
+      "va": "center",
+      "rotation": 270,
+      "bold": false
+    },
+    "sub_3_0": {
+      "x": 0.078,
+      "y": 0.24217,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_3_1": {
+      "x": 0.338,
+      "y": 0.24217,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "sub_3_2": {
+      "x": 0.596,
+      "y": 0.24217,
+      "ha": "left",
+      "va": "bottom",
+      "rotation": 0,
+      "bold": true
+    },
+    "xlabel_3": {
+      "x": 0.326,
+      "y": 0.06656,
+      "ha": "center",
+      "va": "center",
+      "rotation": 45.72,
+      "bold": false
+    },
+    "ylabel_3": {
+      "x": 0.114,
+      "y": 0.09774,
+      "ha": "center",
+      "va": "center",
+      "rotation": -27.66,
+      "bold": false
+    },
+    "zlabel_3": {
+      "x": 0.029,
+      "y": 0.18316,
+      "ha": "center",
+      "va": "center",
+      "rotation": 90,
+      "bold": false
+    },
+    "cblabel_3": {
+      "x": 0.927,
+      "y": 0.1699,
+      "ha": "center",
+      "va": "center",
+      "rotation": 270,
+      "bold": false
+    }
+  },
+  "arrow_bg_scale": 1.45,
+  "arrow_tube_scale": 1,
+  "arrow_head_scale": 1.25
+}

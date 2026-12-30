@@ -1,0 +1,184 @@
+{
+  "coordinate_units": {
+    "x": "m",
+    "y": "m",
+    "z": "m"
+  },
+  "sweep_layout": {
+    "factors": [
+      {
+        "parameter": "f_secondary_test",
+        "levels": [
+          {
+            "level": "64 Hz",
+            "case": "case_freq64_supplemental"
+          },
+          {
+            "level": "256 Hz",
+            "case": "case_freq256_supplemental"
+          },
+          {
+            "level": "384 Hz",
+            "case": "case_freq384"
+          },
+          {
+            "level": "512 Hz",
+            "case": "case_freq512_supplemental"
+          }
+        ]
+      },
+      {
+        "parameter": "water_up8",
+        "levels": [
+          {
+            "level": "2 m",
+            "case": "case_acb16587a6"
+          },
+          {
+            "level": "3.75 m",
+            "case": "case_de726d7fec"
+          },
+          {
+            "level": "5 m",
+            "case": "case_ba00f35c99"
+          },
+          {
+            "level": "6 m",
+            "case": "case_98ca5f4a9f"
+          }
+        ]
+      },
+      {
+        "parameter": "X_negative8",
+        "levels": [
+          {
+            "level": "-42.6 m",
+            "case": "case_a2f4018daa"
+          },
+          {
+            "level": "-49.7 m",
+            "case": "case_b914c3176d"
+          },
+          {
+            "level": "-56.8 m",
+            "case": "case_de726d7fec"
+          },
+          {
+            "level": "-63.9 m",
+            "case": "case_de53ea826c"
+          }
+        ]
+      }
+    ]
+  },
+  "case_profiles": {
+    "case_freq64_supplemental|background": "p01",
+    "case_freq64_supplemental|leak": "p02",
+    "case_freq256_supplemental|background": "p03",
+    "case_freq256_supplemental|leak": "p04",
+    "case_de726d7fec|background": "p03",
+    "case_de726d7fec|leak": "p04",
+    "case_freq512_supplemental|background": "p07",
+    "case_freq512_supplemental|leak": "p08",
+    "case_acb16587a6|background": "p03",
+    "case_acb16587a6|leak": "p09",
+    "case_ba00f35c99|background": "p03",
+    "case_ba00f35c99|leak": "p10",
+    "case_98ca5f4a9f|background": "p03",
+    "case_98ca5f4a9f|leak": "p11",
+    "case_a2f4018daa|background": "p03",
+    "case_a2f4018daa|leak": "p12",
+    "case_b914c3176d|background": "p03",
+    "case_b914c3176d|leak": "p13",
+    "case_de53ea826c|background": "p03",
+    "case_de53ea826c|leak": "p14",
+    "case_freq384|leak": "p06",
+    "case_freq384|background": "p05"
+  },
+  "profile_files": {
+    "p01": {
+      "Hy_abs_mA_m": "L2_NoLeak_Frequency_64Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_NoLeak_Frequency_64Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_NoLeak_Frequency_64Hz_Gzy_per_m.csv"
+    },
+    "p02": {
+      "Hy_abs_mA_m": "L2_Leak_Frequency_64Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_Frequency_64Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_Frequency_64Hz_Gzy_per_m.csv"
+    },
+    "p03": {
+      "Hy_abs_mA_m": "L2_NoLeak_Reference_Frequency_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_NoLeak_Reference_Frequency_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_NoLeak_Reference_Frequency_256Hz_Gzy_per_m.csv"
+    },
+    "p04": {
+      "Hy_abs_mA_m": "L2_Leak_Reference_Frequency_256Hz_WaterLevel_3.75m_ElectrodeX_-56.8m_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_Reference_Frequency_256Hz_WaterLevel_3.75m_ElectrodeX_-56.8m_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_Reference_Frequency_256Hz_WaterLevel_3.75m_ElectrodeX_-56.8m_Gzy_per_m.csv"
+    },
+    "p05": {
+      "Hy_abs_mA_m": "L2_NoLeak_Frequency_384Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_NoLeak_Frequency_384Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_NoLeak_Frequency_384Hz_Gzy_per_m.csv"
+    },
+    "p06": {
+      "Hy_abs_mA_m": "L2_Leak_Frequency_384Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_Frequency_384Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_Frequency_384Hz_Gzy_per_m.csv"
+    },
+    "p07": {
+      "Hy_abs_mA_m": "L2_NoLeak_Frequency_512Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_NoLeak_Frequency_512Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_NoLeak_Frequency_512Hz_Gzy_per_m.csv"
+    },
+    "p08": {
+      "Hy_abs_mA_m": "L2_Leak_Frequency_512Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_Frequency_512Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_Frequency_512Hz_Gzy_per_m.csv"
+    },
+    "p09": {
+      "Hy_abs_mA_m": "L2_Leak_WaterLevel_2m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_WaterLevel_2m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_WaterLevel_2m_256Hz_Gzy_per_m.csv"
+    },
+    "p10": {
+      "Hy_abs_mA_m": "L2_Leak_WaterLevel_5m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_WaterLevel_5m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_WaterLevel_5m_256Hz_Gzy_per_m.csv"
+    },
+    "p11": {
+      "Hy_abs_mA_m": "L2_Leak_WaterLevel_6m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_WaterLevel_6m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_WaterLevel_6m_256Hz_Gzy_per_m.csv"
+    },
+    "p12": {
+      "Hy_abs_mA_m": "L2_Leak_ElectrodeX_-42.6m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ElectrodeX_-42.6m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ElectrodeX_-42.6m_256Hz_Gzy_per_m.csv"
+    },
+    "p13": {
+      "Hy_abs_mA_m": "L2_Leak_ElectrodeX_-49.7m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ElectrodeX_-49.7m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ElectrodeX_-49.7m_256Hz_Gzy_per_m.csv"
+    },
+    "p14": {
+      "Hy_abs_mA_m": "L2_Leak_ElectrodeX_-63.9m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ElectrodeX_-63.9m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ElectrodeX_-63.9m_256Hz_Gzy_per_m.csv"
+    }
+  },
+  "processing": {
+    "source": "Native L2 exports from 300 mol/m3, 256 Hz nominal COMSOL model; Figure 7 frequency group retains its actual 64, 256, 384 and 512 Hz fields.",
+    "y_step_m": 0.1,
+    "note": "CSV values are the downsampled and filtered published plotting quantities, not native solution-node samples. Panel d takes each curve's maximum |Hy| and maximum absolute Gzy; factor axes are not station coordinates.",
+    "hy_gaussian_sigma_m": 1.0,
+    "hz_logratio_gaussian_sigma_m": 1.35,
+    "post_derivative_gaussian_sigma_m": 0.45,
+    "tipper_regularization_mA_per_m": 1.5,
+    "source_file": "Figure_07/Data/Fig07a1-d3_*.csv",
+    "source_sha256": "05fe9cbbe168cbef2f59f9484e5e9da9ff1d53948da626977669fe8871177217",
+    "baseline_frequency_Hz": 256,
+    "reference_profile": "p03",
+    "source_model_sha256": "8bf2787682eb5bdbf55be1db65c0b4bb129ee5886f84fc6a259e325ba3b55931"
+  }
+}

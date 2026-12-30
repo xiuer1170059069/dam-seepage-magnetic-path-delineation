@@ -1,0 +1,38 @@
+{
+  "upstream": {
+    "text": "Upstream",
+    "xy": [
+      124.25,
+      5.0
+    ],
+    "xytext": [
+      148.35,
+      3.3
+    ],
+    "ha": "center",
+    "va": "top",
+    "fontsize": 7.5,
+    "halo": true,
+    "bbox": false,
+    "show_marker": true,
+    "show_arrow": true
+  },
+  "downstream": {
+    "text": "Downstream",
+    "xy": [
+      124.25,
+      21.85
+    ],
+    "xytext": [
+      152.5,
+      22.8
+    ],
+    "ha": "center",
+    "va": "bottom",
+    "fontsize": 7.5,
+    "halo": true,
+    "bbox": false,
+    "show_marker": true,
+    "show_arrow": true
+  }
+}

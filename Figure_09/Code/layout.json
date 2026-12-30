@@ -1,0 +1,56 @@
+{
+  "canvas": {
+    "width": 2232,
+    "height": 2052
+  },
+  "layers": [
+    {
+      "id": "hy",
+      "group": "hy",
+      "x": 445,
+      "y": 1375,
+      "w": 1100,
+      "h": 378,
+      "rotation": 0,
+      "visible": true,
+      "locked": false,
+      "z": 2
+    },
+    {
+      "id": "hz",
+      "group": "hz",
+      "x": 484.7469685419869,
+      "y": 999.27298712793,
+      "w": 1100,
+      "h": 377,
+      "rotation": 0,
+      "visible": true,
+      "locked": false,
+      "z": 4
+    },
+    {
+      "id": "grad",
+      "group": "grad",
+      "x": 524.4937385972394,
+      "y": 742.7926896895275,
+      "w": 1100,
+      "h": 378,
+      "rotation": 0,
+      "visible": true,
+      "locked": false,
+      "z": 5
+    },
+    {
+      "id": "gzy",
+      "group": "gzy",
+      "x": 535.3334961303979,
+      "y": 483.6994558569975,
+      "w": 1100,
+      "h": 377,
+      "rotation": 0,
+      "visible": true,
+      "locked": false,
+      "z": 6
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "coordinate_units": {
+    "x": "m",
+    "y": "m",
+    "z": "m"
+  },
+  "sweep_layout": {
+    "factors": [
+      {
+        "parameter": "Hb",
+        "levels": [
+          {
+            "level": "6 m",
+            "case": "case_7a63cab7e5"
+          },
+          {
+            "level": "7.5 m",
+            "case": "case_de726d7fec"
+          },
+          {
+            "level": "9 m",
+            "case": "case_0e5ada3570"
+          },
+          {
+            "level": "10.5 m",
+            "case": "case_3c1ace1821"
+          }
+        ]
+      },
+      {
+        "parameter": "Lsl",
+        "levels": [
+          {
+            "level": "0.1 m",
+            "case": "case_12d86b5662"
+          },
+          {
+            "level": "0.2 m",
+            "case": "case_de726d7fec"
+          },
+          {
+            "level": "0.3 m",
+            "case": "case_acbd5f0c80"
+          },
+          {
+            "level": "0.4 m",
+            "case": "case_02c9894888"
+          }
+        ]
+      },
+      {
+        "parameter": "slkx",
+        "levels": [
+          {
+            "level": "0.3",
+            "case": "case_3565ce88b2"
+          },
+          {
+            "level": "0.5",
+            "case": "case_6a95116d7f"
+          },
+          {
+            "level": "0.7",
+            "case": "case_e850736f69"
+          },
+          {
+            "level": "1",
+            "case": "case_de726d7fec"
+          }
+        ]
+      }
+    ]
+  },
+  "case_profiles": {
+    "case_7a63cab7e5|background": "p01",
+    "case_7a63cab7e5|leak": "p02",
+    "case_de726d7fec|background": "p01",
+    "case_de726d7fec|leak": "p03",
+    "case_0e5ada3570|background": "p01",
+    "case_0e5ada3570|leak": "p04",
+    "case_3c1ace1821|background": "p01",
+    "case_3c1ace1821|leak": "p05",
+    "case_12d86b5662|background": "p01",
+    "case_12d86b5662|leak": "p06",
+    "case_acbd5f0c80|background": "p01",
+    "case_acbd5f0c80|leak": "p07",
+    "case_02c9894888|background": "p01",
+    "case_02c9894888|leak": "p08",
+    "case_3565ce88b2|background": "p01",
+    "case_3565ce88b2|leak": "p01",
+    "case_6a95116d7f|background": "p01",
+    "case_6a95116d7f|leak": "p09",
+    "case_e850736f69|background": "p01",
+    "case_e850736f69|leak": "p10"
+  },
+  "profile_files": {
+    "p01": {
+      "Hy_abs_mA_m": "L2_NoLeak_Reference_and_Porosity_0.3_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_NoLeak_Reference_and_Porosity_0.3_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_NoLeak_Reference_and_Porosity_0.3_256Hz_Gzy_per_m.csv"
+    },
+    "p02": {
+      "Hy_abs_mA_m": "L2_Leak_DamHeight_6m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_DamHeight_6m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_DamHeight_6m_256Hz_Gzy_per_m.csv"
+    },
+    "p03": {
+      "Hy_abs_mA_m": "L2_Leak_Reference_DamHeight_7.5m_ChannelSize_0.2m_Porosity_1_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_Reference_DamHeight_7.5m_ChannelSize_0.2m_Porosity_1_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_Reference_DamHeight_7.5m_ChannelSize_0.2m_Porosity_1_256Hz_Gzy_per_m.csv"
+    },
+    "p04": {
+      "Hy_abs_mA_m": "L2_Leak_DamHeight_9m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_DamHeight_9m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_DamHeight_9m_256Hz_Gzy_per_m.csv"
+    },
+    "p05": {
+      "Hy_abs_mA_m": "L2_Leak_DamHeight_10.5m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_DamHeight_10.5m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_DamHeight_10.5m_256Hz_Gzy_per_m.csv"
+    },
+    "p06": {
+      "Hy_abs_mA_m": "L2_Leak_ChannelSize_0.1m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ChannelSize_0.1m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ChannelSize_0.1m_256Hz_Gzy_per_m.csv"
+    },
+    "p07": {
+      "Hy_abs_mA_m": "L2_Leak_ChannelSize_0.3m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ChannelSize_0.3m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ChannelSize_0.3m_256Hz_Gzy_per_m.csv"
+    },
+    "p08": {
+      "Hy_abs_mA_m": "L2_Leak_ChannelSize_0.4m_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ChannelSize_0.4m_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ChannelSize_0.4m_256Hz_Gzy_per_m.csv"
+    },
+    "p09": {
+      "Hy_abs_mA_m": "L2_Leak_ChannelPorosity_0.5_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ChannelPorosity_0.5_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ChannelPorosity_0.5_256Hz_Gzy_per_m.csv"
+    },
+    "p10": {
+      "Hy_abs_mA_m": "L2_Leak_ChannelPorosity_0.7_256Hz_Hy_Amplitude_mA_per_m.csv",
+      "d_Hz_abs_dY_mA_m2": "L2_Leak_ChannelPorosity_0.7_256Hz_gz_mA_per_m2.csv",
+      "grad_log_Tzy": "L2_Leak_ChannelPorosity_0.7_256Hz_Gzy_per_m.csv"
+    }
+  },
+  "processing": {
+    "source": "Native L2 exports from 300 mol/m3, 256 Hz nominal COMSOL model; Figure 7 frequency group retains its actual 64, 256, 384 and 512 Hz fields.",
+    "y_step_m": 0.1,
+    "note": "CSV values are the downsampled and filtered published plotting quantities, not native solution-node samples. Panel d takes each curve's maximum |Hy| and maximum absolute Gzy; factor axes are not station coordinates.",
+    "hy_gaussian_sigma_m": 1.0,
+    "hz_logratio_gaussian_sigma_m": 1.35,
+    "post_derivative_gaussian_sigma_m": 0.45,
+    "tipper_regularization_mA_per_m": 1.5,
+    "source_file": "Figure_06/Data/Fig06a1-d3_*.csv",
+    "source_sha256": "9d99ef39bb5d8519be345a2a21ad4dc5e7cb761427a3391692c571147c82452f",
+    "baseline_frequency_Hz": 256,
+    "reference_profile": "p01",
+    "source_model_sha256": "8bf2787682eb5bdbf55be1db65c0b4bb129ee5886f84fc6a259e325ba3b55931"
+  }
+}
